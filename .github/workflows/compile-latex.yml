@@ -7,13 +7,14 @@ jobs:
       - name: Checkout External Repository
         uses: actions/checkout@v4
         with:
-          repository: floriankokoshi/CVs/data_science_tech_resume_template
+          repository: floriankokoshi/CVs-
           token: ${{ secrets.LATEX_REPO_TOKEN }}
-          
+      
       - name: Compile LaTeX document 
         uses: xu-cheng/latex-action@v3
         with:
           root_file: main.tex
+          working_directory: data_science_tech_resume_template
 
       - name: Upload PDF Artifact
         uses: actions/upload-artifact@v4
