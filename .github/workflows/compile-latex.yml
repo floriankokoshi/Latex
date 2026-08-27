@@ -2,7 +2,7 @@ name: Compile LaTex Document
 on: [push]
 jobs:
   build_latex:
-    runs-down: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout External Repository
         uses: actions/checkout@v4
